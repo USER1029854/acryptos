@@ -1,0 +1,18 @@
+{
+  "bsc": {
+    "chainid": 56,
+    "block": 117672599
+  },
+  "ethereum": {
+    "chainid": 1,
+    "block": 25819973
+  },
+  "arbitrum": {
+    "chainid": 42161,
+    "block": 497648316
+  },
+  "base": {
+    "chainid": 8453,
+    "block": 50362119
+  }
+}

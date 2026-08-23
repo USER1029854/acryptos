@@ -1,0 +1,107 @@
+{
+  "target": "DefiLlama acryptos (id 208)",
+  "pinned_blocks": {
+    "bsc": 117672599,
+    "ethereum": 25819973,
+    "arbitrum": 497648316,
+    "base": 50362119
+  },
+  "verdict": "No unprivileged CRITICAL/HIGH found in audited scope. $0 proven unprivileged critical.",
+  "claims": {
+    "INTAKE": {
+      "statement": "DefiLlama record + TVL adapter is an off-chain cop-out naming no contracts; system derived from the team registry.",
+      "evidence": [
+        "evidence/defillama_acryptos_meta.json",
+        "sources/adapter_index.js",
+        "evidence/unrekt_acryptos_asset.json"
+      ]
+    },
+    "SET-ENUM": {
+      "statement": "283 BSC assets enumerated from team registry, ranked by TVL; top 30 grouped by runtime-code hash into template families.",
+      "evidence": [
+        "evidence/bsc_assets_ranked.tsv",
+        "evidence/vault_grouping.json",
+        "evidence/classify_56.json"
+      ]
+    },
+    "CROWN-JEWEL": {
+      "statement": "ACryptoSVault 0x35cadd (acsETH, deprecated) holds 2198.95 ETH (~$5.47M, 58% of BSC TVL); vault->ControllerV2 0xd95b9c08->StrategyVenusLeverageUGV4b 0xa6399786. All exits gated; single-asset Venus fold; not spot-manipulable.",
+      "evidence": [
+        "evidence/eth_venus_vault_state.json",
+        "sources/tree/0x35cadd2daa782556b7fd90a98663bacdb78d863e_ACryptoSVault",
+        "sources/tree/0xd95b9c08285045393862607d6e5fc2d95b9ce129_ControllerV2",
+        "sources/tree/0xa63997866d9e079d585769805222623781d218a2_StrategyACryptoSVenusLeverageUGV4b"
+      ]
+    },
+    "ACLM-SPOT-INDEPENDENT": {
+      "statement": "ACLM balance()/getPricePerFullShare invariant under +/-30% pool slot0 manipulation on fork; share value is liquidity-based not spot-priced.",
+      "evidence": [
+        "scripts/fork.py",
+        "scripts/Manip.sol",
+        "CARRY_FORWARD.md"
+      ]
+    },
+    "ACLM-VLT-GUARD": {
+      "statement": "ACLM deposit(fa80327e), checkUpkeep and performUpkeep all revert Error('VLT') under any spot-vs-TWAP deviation on fork; atomic price-manipulation blocked. Baseline deposit(1 ETH + 20 BNB) mints 40.935 shares.",
+      "evidence": [
+        "scripts/rebalance_slot0.py",
+        "evidence/seed_deposit_input.txt",
+        "CARRY_FORWARD.md"
+      ]
+    },
+    "GEN2-DEPOSIT-FAIR": {
+      "statement": "gen2 base deposit(uint256) mints exactly amount*totalSupply/balance() (1000 XRP -> 972.6292 shares == 1000*ts/balance) on fork.",
+      "evidence": [
+        "scripts/fork.py",
+        "CARRY_FORWARD.md"
+      ]
+    },
+    "ACS-MINT-GATED": {
+      "statement": "ACS OFT mint(address,uint256) reverts '!governance'; forged lzReceive reverts '!LZ' (endpoint-gated).",
+      "evidence": [
+        "decompiled/acs_impl.bin",
+        "CARRY_FORWARD.md"
+      ]
+    },
+    "DISTRIBUTOR": {
+      "statement": "Distributor 0x3ef3d8ba (impl 0x4195faab) holds $44k USDT; is the standard Angle Merkl distributor template (dispute + _verifyProof + governor recovery).",
+      "evidence": [
+        "sources/tree/0x4195faaba1cbad584fe2fec711d788cdb9a6a9a7_Distributor"
+      ]
+    },
+    "F-1": {
+      "statement": "Legacy gen1 ACryptoSVault (yVault v1) first-depositor share inflation; LOW - needs future victim, empty active vaults on-chain are gen2 (immune). ~$0 live.",
+      "evidence": [
+        "sources/tree/0x35cadd2daa782556b7fd90a98663bacdb78d863e_ACryptoSVault"
+      ]
+    },
+    "F-2": {
+      "statement": "StrategyVenusLeverageUGV4 setWithdrawalFee is strategist-settable & uncapped; tightened to governance-only in V4b. Privileged, not unprivileged.",
+      "evidence": [
+        "sources/tree/0xd70a5e7ffa2c9be75856b15393b75a8e6431263f_StrategyACryptoSVenusLeverageUGV4",
+        "sources/tree/0xa63997866d9e079d585769805222623781d218a2_StrategyACryptoSVenusLeverageUGV4b"
+      ]
+    },
+    "F-3": {
+      "statement": "harvest() swaps XVS->want with amountOutMin=0 (EOA-gated). MEV/out-of-scope, touches yield not principal.",
+      "evidence": [
+        "sources/tree/0xa63997866d9e079d585769805222623781d218a2_StrategyACryptoSVenusLeverageUGV4b"
+      ]
+    },
+    "CONTROLLERS": {
+      "statement": "5 controller instances (ControllerV2 x3, Controller x2) all standard Yearn: withdraw=vault-only, admin=strategist/governance. earn() permissionless but non-draining.",
+      "evidence": [
+        "sources/tree/0xd95b9c08285045393862607d6e5fc2d95b9ce129_ControllerV2",
+        "sources/tree/0xeb8f15086274586f95c551890a29077a5b6e5e55_Controller",
+        "evidence/vault_grouping.json"
+      ]
+    },
+    "SOLVENCY": {
+      "statement": "Crown-jewel balance 2198.9481 ETH @pinned, 2198.9502 @head (negligible interest drift); solvent. Total TVL ~$10.56M.",
+      "evidence": [
+        "evidence/eth_venus_vault_state.json",
+        "evidence/unrekt_acryptos_asset.json"
+      ]
+    }
+  }
+}

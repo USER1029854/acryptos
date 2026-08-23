@@ -1,0 +1,9 @@
+# Copy to config.sh and fill in. config.sh is gitignored (contains secrets).
+export ETHERSCAN_KEY="<etherscan-v2-key>"
+export ETHERSCAN_KEY2="<etherscan-v2-key-2>"
+export BLOCKSCOUT_KEY="<blockscout-key>"
+export BSC_RPC="<bsc-rpc-url>"
+export ETH_RPC="<eth-rpc-url>"
+export POLY_RPC="<polygon-rpc-url>"
+export ARB_RPC="<arbitrum-rpc-url>"
+export BASE_RPC="<base-rpc-url>"

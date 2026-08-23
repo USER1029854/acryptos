@@ -1,0 +1,804 @@
+// SPDX-License-Identifier: UNLICENSED
+// Metadata ipfs://Qma4cQFMdHtmNJSi8rY4VNtThbcvxrssX6RaAK33p2CSdZ
+pragma solidity 0.8.19;
+
+contract Contract {
+
+    event 7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498;
+
+    unknown var1__1; // Slot #357
+    unknown var2__2; // Slot #358
+    unknown var3__3; // Slot #0
+    unknown var4__4; // Slot #101
+    unknown var5__5; // Slot #352
+    unknown var6__6; // Slot #354
+    unknown var7__7; // Slot #353
+    unknown var8__8; // Slot #351
+
+    fallback() external payable {
+        if ((msg.data.length < 0x4) == 0) {
+            undefined local0 = msg.data >>> 0xe0; // #refs 19
+            if ((0x5356c667 > local0) == 0) {
+                if ((0x9da4b7f9 > local0) == 0) {
+                    if (msg.sig == 9da4b7f9) {
+                        $9da4b7f9();
+                    } else {
+                        if (msg.sig == aaf10f42) {
+                            $aaf10f42();
+                        } else {
+                            if (msg.sig == ae2c5a97) {
+                                $ae2c5a97();
+                            } else {
+                                if (msg.sig == c4d66de8) {
+                                    $c4d66de8();
+                                } else {
+                                    if (msg.sig == f77c4791) {
+                                        $f77c4791();
+                                    } else {
+                                        revert();
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                if (msg.sig == 5356c667) {
+                    $5356c667();
+                } else {
+                    if (msg.sig == 61654bda) {
+                        $61654bda();
+                    } else {
+                        if (msg.sig == 92eefe9b) {
+                            $92eefe9b();
+                        } else {
+                            if (msg.sig == 95308287) {
+                                $95308287();
+                            } else {
+                                revert();
+                            }
+                        }
+                    }
+                }
+            }
+            if ((0x490c6ca2 > local0) == 0) {
+                if (msg.sig == 490c6ca2) {
+                    $490c6ca2();
+                } else {
+                    if (msg.sig == 4aa3aaf5) {
+                        $4aa3aaf5();
+                    } else {
+                        if (msg.sig == 4f1ef286) {
+                            $4f1ef286();
+                        } else {
+                            if (msg.sig == 52d1902d) {
+                                $52d1902d();
+                            } else {
+                                revert();
+                            }
+                        }
+                    }
+                }
+            }
+            if (msg.sig == 0eb43f8d) {
+                $0eb43f8d();
+            } else {
+                if (msg.sig == 16f0115b) {
+                    $16f0115b();
+                } else {
+                    if (msg.sig == 170fbe98) {
+                        $170fbe98();
+                    } else {
+                        if (msg.sig == 3659cfe6) {
+                            $3659cfe6();
+                        } else {
+                            revert();
+                        }
+                    }
+                }
+            }
+        }
+        revert();
+    }
+
+    function 95308287(/*no signature*/) public returns (unknown) {
+        require(msg.value == 0);
+        return var_6 << 0x1e >> 0x1e << 0x1e >> 0x1e;
+    }
+
+    function 9da4b7f9(/*no signature*/) public returns (unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown) {
+        require(msg.value == 0);
+        undefined local3 = memory[0x40]; // #refs 15
+        undefined local6 = memory[0x40]; // #refs 30
+        undefined local7 = 0xff; // #refs 5
+        undefined local8 = var_1; // #refs 13
+        undefined local10 = 0xffff; // #refs 1
+        undefined local13 = memory[0x40]; // #refs 14
+        undefined local25 = 0x160; // #refs 1
+        undefined local27 = 0x180; // #refs 1
+        undefined local29 = 0x1a0; // #refs 1
+        undefined local31 = 0x1c0; // #refs 1
+        return (var_1, var_1 / 0x100, var_1 / 0x10000, var_1 / 0x1000000, var_1 / 0x100000000, var_1 / 0x10000000000, var_1 / 0x100000000000000, var_1 / 0x100000000000000000000, var_1 / 0x1000000000000000000000000, var_1 / 0x10000000000000000000000000000, var_1 / 0x1000000000000000000000000000000, var_1 / 0x100000000000000000000000000000000 << 0x20 >> 0x20 << 0x20 >> 0x20, var_1 / 0x10000000000000000000000000000000000 << 0x20 >> 0x20 << 0x20 >> 0x20, var_1 / 0x1000000000000000000000000000000000000 << 0x1f >> 0x1f << 0x1f >> 0x1f, var_1 / 0x10000000000000000000000000000000000000000 << 0x1f >> 0x1f << 0x1f >> 0x1f, var_2);
+    }
+
+    function aaf10f42(/*no signature*/) public returns (unknown) {
+        require(msg.value == 0);
+        undefined local2 = 0x0; // #refs 1
+        return storage[this.code[0x1dd6:(0x1dd6+0x20)]];
+    }
+
+    function ae2c5a97(/*no signature*/) public payable returns (uint256) {
+        undefined local3 = 0x4; // #refs 4
+        require((msg.data.length - local3 < 0x80) == 0);
+        undefined local5 = msg.data[local3 + 0x40]; // #refs 5
+        require(local5 == (local5 & (0x1 << 0xa0) - 0x1));
+        undefined local6 = msg.data[local3 + 0x60]; // #refs 5
+        require(local6 == (local6 & (0x1 << 0xa0) - 0x1));
+        undefined local8 = memory[0x40]; // #refs 5
+        undefined local10 = 0x40b3ec3d5ebbab1db1ab89e5d4f0d6b4b196199e; // #refs 5
+        undefined local11 = memory[0x40]; // #refs 11
+        undefined local13 = memory[local8]; // #refs 2
+        undefined local14 = memory[0x40]; // #refs 1
+        undefined local15 = 0x0; // #refs 2
+        undefined local18 = memory[0x40]; // #refs 1
+        uint local21 = returndatasize(); // #refs 1
+        if (local21 != 0x0) {
+            undefined local22 = memory[0x40]; // #refs 11
+            undefined local23 = staticcall(gasleft(),(0x1 << 0xa0) - 0x1 & local10,local18,local13 + local14 - local18,local18,0x0); // #refs 1
+            if (local23 == 0 == 0) {
+                if ((0x0 - memory[local22]) == 0) {
+                    require(address(local10 & (0x1 << 0xa0) - 0x1).code.length);
+                    undefined local24 = 0x20 + local22; // #refs 2
+                    require((local24 + memory[local22] - local24 < 0x20) == 0);
+                    undefined local26 = memory[local24]; // #refs 3
+                    require(local26 == (local26 & (0x1 << 0xa0) - 0x1));
+                    undefined local27 = memory[0x40]; // #refs 3
+                    undefined local32 = memory[0x40]; // #refs 2
+                    undefined local35 = memory[0x40]; // #refs 1
+                    throw('Memory destination for CODECOPY is not reducible to Val');
+                }
+                undefined local24 = 0x20 + local22; // #refs 2
+                require((local24 + memory[local22] - local24 < 0x20) == 0);
+                undefined local26 = memory[local24]; // #refs 3
+                require(local26 == (local26 & (0x1 << 0xa0) - 0x1));
+                undefined local27 = memory[0x40]; // #refs 3
+                undefined local32 = memory[0x40]; // #refs 2
+                undefined local35 = memory[0x40]; // #refs 1
+                throw('Memory destination for CODECOPY is not reducible to Val');
+            }
+            require(memory[local22] == 0);
+            undefined local25 = 0x4 + memory[0x40]; // #refs 1
+            undefined local26 = memory[local11]; // #refs 3
+            undefined local27 = 0x0; // #refs 2
+            undefined local28 = local11 + 0x20; // #refs 1
+            undefined local29 = local25 + 0x40; // #refs 1
+            undefined local30 = 0x20 + local27; // #refs 2
+            revert(memory[memory[0x40]:(memory[0x40]+0x40 + (~0x1f & 0x1f + local26) + local25 - memory[0x40])]);
+        }
+        undefined local22 = staticcall(gasleft(),(0x1 << 0xa0) - 0x1 & local10,local18,local13 + local14 - local18,local18,0x0); // #refs 1
+        undefined local23 = 0x60; // #refs 8
+        if (local22 == 0 == 0) {
+            if ((0x0 - memory[local23]) == 0) {
+                require(address(local10 & (0x1 << 0xa0) - 0x1).code.length, "Address: call to non-contract");
+                undefined local24 = 0x20 + local23; // #refs 2
+                require((local24 + memory[local23] - local24 < 0x20) == 0);
+                undefined local26 = memory[local24]; // #refs 8
+                require(local26 == (local26 & (0x1 << 0xa0) - 0x1));
+                undefined local27 = memory[0x40]; // #refs 3
+                undefined local32 = memory[0x40]; // #refs 5
+                undefined local35 = memory[0x40]; // #refs 11
+                undefined local37 = memory[local32]; // #refs 6
+                undefined local38 = memory[0x40]; // #refs 5
+                undefined local39 = 0x0; // #refs 2
+                undefined local40 = local32 + 0x20; // #refs 4
+                undefined local41 = 0x20 + local39; // #refs 2
+                undefined local42 = 0x20 + local41; // #refs 2
+                undefined local43 = 0x20 + local42; // #refs 2
+                undefined local44 = 0x20 + local43; // #refs 2
+                undefined local46 = memory[0x40]; // #refs 1
+                uint local49 = returndatasize(); // #refs 1
+                if (local49 != 0x0) {
+                    undefined local50 = memory[0x40]; // #refs 11
+                    undefined local51 = delegatecall(gasleft(),(0x1 << 0xa0) - 0x1 & local26,local46,local37 + local38 - local46,local46,0x0); // #refs 1
+                    if (local51 == 0 == 0) {
+                        if ((0x0 - memory[local50]) == 0) {
+                            require(address(local26 & (0x1 << 0xa0) - 0x1).code.length);
+                            undefined local52 = 0x20 + local50; // #refs 1
+                            require((local52 + memory[local50] - local52 < 0x20) == 0);
+                            return memory[memory[0x40]:(memory[0x40]+0x20 + memory[0x40] - memory[0x40])];
+                        }
+                        undefined local52 = 0x20 + local50; // #refs 1
+                        require((local52 + memory[local50] - local52 < 0x20) == 0);
+                        return memory[memory[0x40]:(memory[0x40]+0x20 + memory[0x40] - memory[0x40])];
+                    }
+                    require(memory[local50] == 0);
+                    undefined local53 = 0x4 + memory[0x40]; // #refs 1
+                }
+                undefined local50 = delegatecall(gasleft(),(0x1 << 0xa0) - 0x1 & local26,local46,local37 + local38 - local46,local46,0x0); // #refs 1
+                undefined local51 = 0x60; // #refs 9
+                if (local50 == 0 == 0) {
+                    if ((0x0 - memory[local51]) == 0) {
+                        require(address(local26 & (0x1 << 0xa0) - 0x1).code.length, "Address: call to non-contract");
+                        undefined local52 = 0x20 + local51; // #refs 1
+                        require((local52 + memory[local51] - local52 < 0x20) == 0);
+                        return 0x4;
+                    }
+                    undefined local52 = 0x20 + local51; // #refs 1
+                    require((local52 + memory[local51] - local52 < 0x20) == 0);
+                    return 0x4;
+                }
+                require(memory[local51] == 0);
+                undefined local53 = 0x4 + memory[0x40]; // #refs 1
+            }
+        }
+        require(memory[local23] == 0);
+        undefined local25 = 0x4 + memory[0x40]; // #refs 1
+    }
+
+    function c4d66de8(/*no signature*/) public {
+        require(msg.value == 0);
+        undefined local2 = 0x4; // #refs 1
+        require((msg.data.length - local2 < 0x20) == 0);
+        undefined local4 = msg.data[local2]; // #refs 29
+        require(local4 == (local4 & (0x1 << 0xa0) - 0x1));
+        undefined local5 = (0xff & var_3 / 0x100) == 0; // #refs 14
+        if (local5 == 0 == 0) {
+            if ((var_3 & 0xff) < 0x1 == 0) {
+                if (address(address(this)).code.length == 0 == 0 == 0) {
+                    require(0x1 == (0xff & var_3), 0x8c379a0, 0x20, 0x2e, 0x496e697469616c697a61626c653a20636f6e747261637420697320616c726561, 0x647920696e697469616c697a6564000000000000000000000000000000000000);
+                    var_3 = 0x1 | ~0xff & var_3;
+                    if (local5 == 0 == 0) {
+                        var_3 = 0x100 | ~0xff00 & var_3;
+                        undefined local10 = (0xff & var_3 / 0x100) == 0; // #refs 12
+                        if (local10 == 0 == 0) {
+                            if ((var_3 & 0xff) < 0x1 == 0) {
+                                if (address(address(this)).code.length == 0 == 0 == 0) {
+                                    require(0x1 == (0xff & var_3), 0x8c379a0, 0x20, 0x2e, 0x496e697469616c697a61626c653a20636f6e747261637420697320616c726561, 0x647920696e697469616c697a6564000000000000000000000000000000000000);
+                                    var_3 = 0x1 | ~0xff & var_3;
+                                    if (local10 == 0 == 0) {
+                                        var_3 = 0x100 | ~0xff00 & var_3;
+                                        require(0xff & var_3 / 0x100, 0x8c379a0, 0x20, 0x2b, 0x496e697469616c697a61626c653a20636f6e7472616374206973206e6f742069, 0x6e697469616c697a696e67000000000000000000000000000000000000000000);
+                                        require(0xff & var_3 / 0x100, 0x8c379a0, 0x20, 0x2b, 0x496e697469616c697a61626c653a20636f6e7472616374206973206e6f742069, 0x6e697469616c697a696e67000000000000000000000000000000000000000000);
+                                        undefined local15 = (0xff & var_3 / 0x100) == 0; // #refs 19
+                                        if (local15 == 0 == 0) {
+                                            if ((var_3 & 0xff) < 0x1 == 0) {
+                                                if (address(address(this)).code.length == 0 == 0 == 0) {
+                                                    require(0x1 == (0xff & var_3), 0x8c379a0, 0x20, 0x2e, 0x496e697469616c697a61626c653a20636f6e747261637420697320616c726561, 0x647920696e697469616c697a6564000000000000000000000000000000000000);
+                                                    var_3 = 0x1 | ~0xff & var_3;
+                                                    if (local15 == 0 == 0) {
+                                                        var_3 = 0x100 | ~0xff00 & var_3;
+                                                        var_4 = local4 & (0x1 << 0xa0) - 0x1 | ~((0x1 << 0xa0) - 0x1) & var_4;
+                                                        if (local15 == 0 == 0) {
+                                                            var_3 = ~0xff00 & var_3;
+                                                            log(0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498, 0x1);
+                                                            if (local10 == 0 == 0) {
+                                                                var_3 = ~0xff00 & var_3;
+                                                                log(0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498, 0x1);
+                                                                if (local5 == 0 == 0) {
+                                                                    var_3 = ~0xff00 & var_3;
+                                                                    log(0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498, 0x1);
+                                                                    return;
+                                                                }
+                                                                return;
+                                                            }
+                                                            if (local5 == 0 == 0) {
+                                                                var_3 = ~0xff00 & var_3;
+                                                                log(0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498, 0x1);
+                                                                return;
+                                                            }
+                                                            return;
+                                                        }
+                                                        if (local10 == 0 == 0) {
+                                                            var_3 = ~0xff00 & var_3;
+                                                            log(0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498, 0x1);
+                                                            if (local5 == 0 == 0) {
+                                                                var_3 = ~0xff00 & var_3;
+                                                                log(0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498, 0x1);
+                                                                return;
+                                                            }
+                                                            return;
+                                                        }
+                                                        if (local5 == 0 == 0) {
+                                                            var_3 = ~0xff00 & var_3;
+                                                            log(0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498, 0x1);
+                                                            return;
+                                                        }
+                                                        return;
+                                                    }
+                                                    var_4 = local4 & (0x1 << 0xa0) - 0x1 | ~((0x1 << 0xa0) - 0x1) & var_4;
+                                                    if (local15 == 0 == 0) {
+                                                        var_3 = ~0xff00 & var_3;
+                                                        log(0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498, 0x1);
+                                                        if (local10 == 0 == 0) {
+                                                            var_3 = ~0xff00 & var_3;
+                                                            log(0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498, 0x1);
+                                                            if (local5 == 0 == 0) {
+                                                                var_3 = ~0xff00 & var_3;
+                                                                log(0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498, 0x1);
+                                                                return;
+                                                            }
+                                                            return;
+                                                        }
+                                                        if (local5 == 0 == 0) {
+                                                            var_3 = ~0xff00 & var_3;
+                                                            log(0x7f26b83ff96e1f2b6a682f133852f6798a09c465da95921460cefb3847402498, 0x1);
+                                                            return;
+                                                        }
+                                                    }
+                                                    if (local10 == 0 == 0) {
+                                                        var_3 = ~0xff00 & var_3;
+                                                    }
+                                                }
+                                                require(address(address(this)).code.length == 0, 0x8c379a0, 0x20, 0x2e, 0x496e697469616c697a61626c653a20636f6e747261637420697320616c726561, 0x647920696e697469616c697a6564000000000000000000000000000000000000);
+                                                var_3 = 0x1 | ~0xff & var_3;
+                                                if (local15 == 0 == 0) {
+                                                    var_3 = 0x100 | ~0xff00 & var_3;
+                                                    var_4 = local4 & (0x1 << 0xa0) - 0x1 | ~((0x1 << 0xa0) - 0x1) & var_4;
+                                                    if (local15 == 0 == 0) {
+                                                        var_3 = ~0xff00 & var_3;
+                                                    }
+                                                }
+                                                var_4 = local4 & (0x1 << 0xa0) - 0x1 | ~((0x1 << 0xa0) - 0x1) & var_4;
+                                                if (local15 == 0 == 0) {
+                                                    var_3 = ~0xff00 & var_3;
+                                                }
+                                            }
+                                            if ((var_3 & 0xff) < 0x1 == 0) {
+                                                undefined local19 = 0x4 + memory[0x40]; // #refs 2
+                                            }
+                                            var_3 = 0x1 | ~0xff & var_3;
+                                            if (local15 == 0 == 0) {
+                                                var_3 = 0x100 | ~0xff00 & var_3;
+                                                var_4 = local4 & (0x1 << 0xa0) - 0x1 | ~((0x1 << 0xa0) - 0x1) & var_4;
+                                                if (local15 == 0 == 0) {
+                                                    var_3 = ~0xff00 & var_3;
+                                                }
+                                            }
+                                            var_4 = local4 & (0x1 << 0xa0) - 0x1 | ~((0x1 << 0xa0) - 0x1) & var_4;
+                                            if (local15 == 0 == 0) {
+                                                var_3 = ~0xff00 & var_3;
+                                            }
+                                        }
+                                        if (local15 == 0) {
+                                            if (address(address(this)).code.length == 0 == 0 == 0) {
+                                                if (0x1 != (0xff & var_3)) {
+                                                    undefined local19 = 0x4 + memory[0x40]; // #refs 2
+                                                }
+                                                var_3 = 0x1 | ~0xff & var_3;
+                                                if (local15 == 0 == 0) {
+                                                    var_3 = 0x100 | ~0xff00 & var_3;
+                                                    var_4 = local4 & (0x1 << 0xa0) - 0x1 | ~((0x1 << 0xa0) - 0x1) & var_4;
+                                                    if (local15 == 0 == 0) {
+                                                        var_3 = ~0xff00 & var_3;
+                                                    }
+                                                }
+                                                var_4 = local4 & (0x1 << 0xa0) - 0x1 | ~((0x1 << 0xa0) - 0x1) & var_4;
+                                                if (local15 == 0 == 0) {
+                                                    var_3 = ~0xff00 & var_3;
+                                                }
+                                            }
+                                            if (address(address(this)).code.length == 0 == 0) {
+                                                undefined local19 = 0x4 + memory[0x40]; // #refs 2
+                                            }
+                                            var_3 = 0x1 | ~0xff & var_3;
+                                            if (local15 == 0 == 0) {
+                                                var_3 = 0x100 | ~0xff00 & var_3;
+                                                var_4 = local4 & (0x1 << 0xa0) - 0x1 | ~((0x1 << 0xa0) - 0x1) & var_4;
+                                                if (local15 == 0 == 0) {
+                                                    var_3 = ~0xff00 & var_3;
+                                                }
+                                            }
+                                            var_4 = local4 & (0x1 << 0xa0) - 0x1 | ~((0x1 << 0xa0) - 0x1) & var_4;
+                                            if (local15 == 0 == 0) {
+                                                var_3 = ~0xff00 & var_3;
+                                            }
+                                        }
+                                        if (local15 == 0) {
+                                            undefined local18 = 0x4 + memory[0x40]; // #refs 2
+                                        }
+                                        var_3 = 0x1 | ~0xff & var_3;
+                                        if (local15 == 0 == 0) {
+                                            var_3 = 0x100 | ~0xff00 & var_3;
+                                            var_4 = local4 & (0x1 << 0xa0) - 0x1 | ~((0x1 << 0xa0) - 0x1) & var_4;
+                                            if (local15 == 0 == 0) {
+                                                var_3 = ~0xff00 & var_3;
+                                            }
+                                        }
+                                    }
+                                    if ((0xff & var_3 / 0x100) == 0) {
+                                        undefined local14 = memory[0x40]; // #refs 3
+                                    }
+                                    if ((0xff & var_3 / 0x100) == 0) {
+                                        undefined local14 = memory[0x40]; // #refs 3
+                                    }
+                                    undefined local14 = (0xff & var_3 / 0x100) == 0; // #refs 7
+                                    if (local14 == 0 == 0) {
+                                        if ((var_3 & 0xff) < 0x1 == 0) {
+                                            if (address(address(this)).code.length == 0 == 0 == 0) {
+                                                if (0x1 != (0xff & var_3)) {
+                                                    undefined local19 = 0x4 + memory[0x40]; // #refs 2
+                                                }
+                                                var_3 = 0x1 | ~0xff & var_3;
+                                                if (local14 == 0 == 0) {
+                                                    var_3 = 0x100 | ~0xff00 & var_3;
+                                                }
+                                            }
+                                            if (address(address(this)).code.length == 0 == 0) {
+                                                undefined local19 = 0x4 + memory[0x40]; // #refs 2
+                                            }
+                                            var_3 = 0x1 | ~0xff & var_3;
+                                            if (local14 == 0 == 0) {
+                                                var_3 = 0x100 | ~0xff00 & var_3;
+                                            }
+                                        }
+                                        if ((var_3 & 0xff) < 0x1 == 0) {
+                                            undefined local18 = 0x4 + memory[0x40]; // #refs 2
+                                        }
+                                        var_3 = 0x1 | ~0xff & var_3;
+                                        if (local14 == 0 == 0) {
+                                            var_3 = 0x100 | ~0xff00 & var_3;
+                                        }
+                                    }
+                                    if (local14 == 0) {
+                                        if (address(address(this)).code.length == 0 == 0 == 0) {
+                                            if (0x1 != (0xff & var_3)) {
+                                            }
+                                            var_3 = 0x1 | ~0xff & var_3;
+                                            if (local14 == 0 == 0) {
+                                                var_3 = 0x100 | ~0xff00 & var_3;
+                                            }
+                                        }
+                                        if (address(address(this)).code.length == 0 == 0) {
+                                        }
+                                        var_3 = 0x1 | ~0xff & var_3;
+                                        if (local14 == 0 == 0) {
+                                            var_3 = 0x100 | ~0xff00 & var_3;
+                                        }
+                                    }
+                                }
+                                if (address(address(this)).code.length == 0 == 0) {
+                                }
+                                var_3 = 0x1 | ~0xff & var_3;
+                                if (local10 == 0 == 0) {
+                                    var_3 = 0x100 | ~0xff00 & var_3;
+                                    if ((0xff & var_3 / 0x100) == 0) {
+                                        undefined local15 = memory[0x40]; // #refs 3
+                                    }
+                                    if ((0xff & var_3 / 0x100) == 0) {
+                                        undefined local15 = memory[0x40]; // #refs 3
+                                    }
+                                    undefined local15 = (0xff & var_3 / 0x100) == 0; // #refs 2
+                                    if (local15 == 0 == 0) {
+                                        if ((var_3 & 0xff) < 0x1 == 0) {
+                                            if (address(address(this)).code.length == 0 == 0 == 0) {
+                                            }
+                                        }
+                                    }
+                                    if (local15 == 0) {
+                                        if (address(address(this)).code.length == 0 == 0 == 0) {
+                                        }
+                                    }
+                                }
+                                if ((0xff & var_3 / 0x100) == 0) {
+                                    undefined local14 = memory[0x40]; // #refs 3
+                                }
+                                if ((0xff & var_3 / 0x100) == 0) {
+                                    undefined local14 = memory[0x40]; // #refs 3
+                                }
+                                undefined local14 = (0xff & var_3 / 0x100) == 0; // #refs 2
+                                if (local14 == 0 == 0) {
+                                    if ((var_3 & 0xff) < 0x1 == 0) {
+                                        if (address(address(this)).code.length == 0 == 0 == 0) {
+                                        }
+                                    }
+                                }
+                                if (local14 == 0) {
+                                    if (address(address(this)).code.length == 0 == 0 == 0) {
+                                    }
+                                }
+                            }
+                            if ((var_3 & 0xff) < 0x1 == 0) {
+                            }
+                            var_3 = 0x1 | ~0xff & var_3;
+                            if (local10 == 0 == 0) {
+                                var_3 = 0x100 | ~0xff00 & var_3;
+                                if ((0xff & var_3 / 0x100) == 0) {
+                                    undefined local14 = memory[0x40]; // #refs 3
+                                }
+                                if ((0xff & var_3 / 0x100) == 0) {
+                                    undefined local14 = memory[0x40]; // #refs 3
+                                }
+                                undefined local14 = (0xff & var_3 / 0x100) == 0; // #refs 2
+                                if (local14 == 0 == 0) {
+                                    if ((var_3 & 0xff) < 0x1 == 0) {
+                                        if (address(address(this)).code.length == 0 == 0 == 0) {
+                                        }
+                                    }
+                                }
+                                if (local14 == 0) {
+                                    if (address(address(this)).code.length == 0 == 0 == 0) {
+                                    }
+                                }
+                            }
+                            if ((0xff & var_3 / 0x100) == 0) {
+                                undefined local13 = memory[0x40]; // #refs 3
+                            }
+                        }
+                        if (local10 == 0) {
+                            if (address(address(this)).code.length == 0 == 0 == 0) {
+                                if (0x1 != (0xff & var_3)) {
+                                }
+                                var_3 = 0x1 | ~0xff & var_3;
+                                if (local10 == 0 == 0) {
+                                    var_3 = 0x100 | ~0xff00 & var_3;
+                                }
+                            }
+                            if (address(address(this)).code.length == 0 == 0) {
+                            }
+                            var_3 = 0x1 | ~0xff & var_3;
+                            if (local10 == 0 == 0) {
+                                var_3 = 0x100 | ~0xff00 & var_3;
+                            }
+                        }
+                        if (local10 == 0) {
+                        }
+                        var_3 = 0x1 | ~0xff & var_3;
+                        if (local10 == 0 == 0) {
+                            var_3 = 0x100 | ~0xff00 & var_3;
+                        }
+                    }
+                    undefined local9 = (0xff & var_3 / 0x100) == 0; // #refs 7
+                    if (local9 == 0 == 0) {
+                        if ((var_3 & 0xff) < 0x1 == 0) {
+                            if (address(address(this)).code.length == 0 == 0 == 0) {
+                                if (0x1 != (0xff & var_3)) {
+                                }
+                                var_3 = 0x1 | ~0xff & var_3;
+                                if (local9 == 0 == 0) {
+                                    var_3 = 0x100 | ~0xff00 & var_3;
+                                }
+                            }
+                            if (address(address(this)).code.length == 0 == 0) {
+                            }
+                            var_3 = 0x1 | ~0xff & var_3;
+                            if (local9 == 0 == 0) {
+                                var_3 = 0x100 | ~0xff00 & var_3;
+                            }
+                        }
+                        if ((var_3 & 0xff) < 0x1 == 0) {
+                        }
+                        var_3 = 0x1 | ~0xff & var_3;
+                        if (local9 == 0 == 0) {
+                            var_3 = 0x100 | ~0xff00 & var_3;
+                        }
+                    }
+                    if (local9 == 0) {
+                        if (address(address(this)).code.length == 0 == 0 == 0) {
+                            if (0x1 != (0xff & var_3)) {
+                            }
+                            var_3 = 0x1 | ~0xff & var_3;
+                            if (local9 == 0 == 0) {
+                                var_3 = 0x100 | ~0xff00 & var_3;
+                            }
+                        }
+                        if (address(address(this)).code.length == 0 == 0) {
+                        }
+                        var_3 = 0x1 | ~0xff & var_3;
+                        if (local9 == 0 == 0) {
+                            var_3 = 0x100 | ~0xff00 & var_3;
+                        }
+                    }
+                }
+                if (address(address(this)).code.length == 0 == 0) {
+                }
+                var_3 = 0x1 | ~0xff & var_3;
+                if (local5 == 0 == 0) {
+                    var_3 = 0x100 | ~0xff00 & var_3;
+                    undefined local10 = (0xff & var_3 / 0x100) == 0; // #refs 2
+                    if (local10 == 0 == 0) {
+                        if ((var_3 & 0xff) < 0x1 == 0) {
+                            if (address(address(this)).code.length == 0 == 0 == 0) {
+                            }
+                        }
+                    }
+                    if (local10 == 0) {
+                        if (address(address(this)).code.length == 0 == 0 == 0) {
+                        }
+                    }
+                }
+                undefined local9 = (0xff & var_3 / 0x100) == 0; // #refs 2
+                if (local9 == 0 == 0) {
+                    if ((var_3 & 0xff) < 0x1 == 0) {
+                        if (address(address(this)).code.length == 0 == 0 == 0) {
+                        }
+                    }
+                }
+                if (local9 == 0) {
+                    if (address(address(this)).code.length == 0 == 0 == 0) {
+                    }
+                }
+            }
+            if ((var_3 & 0xff) < 0x1 == 0) {
+            }
+            var_3 = 0x1 | ~0xff & var_3;
+            if (local5 == 0 == 0) {
+                var_3 = 0x100 | ~0xff00 & var_3;
+                undefined local9 = (0xff & var_3 / 0x100) == 0; // #refs 2
+                if (local9 == 0 == 0) {
+                    if ((var_3 & 0xff) < 0x1 == 0) {
+                        if (address(address(this)).code.length == 0 == 0 == 0) {
+                        }
+                    }
+                }
+                if (local9 == 0) {
+                    if (address(address(this)).code.length == 0 == 0 == 0) {
+                    }
+                }
+            }
+            undefined local8 = (0xff & var_3 / 0x100) == 0; // #refs 1
+            if (local8 == 0 == 0) {
+                if ((var_3 & 0xff) < 0x1 == 0) {
+                    if (address(address(this)).code.length == 0 == 0 == 0) {
+                    }
+                }
+            }
+        }
+        if (local5 == 0) {
+            if (address(address(this)).code.length == 0 == 0 == 0) {
+                if (0x1 != (0xff & var_3)) {
+                }
+                var_3 = 0x1 | ~0xff & var_3;
+                if (local5 == 0 == 0) {
+                    var_3 = 0x100 | ~0xff00 & var_3;
+                    undefined local9 = (0xff & var_3 / 0x100) == 0; // #refs 1
+                    if (local9 == 0 == 0) {
+                    }
+                }
+                undefined local8 = (0xff & var_3 / 0x100) == 0; // #refs 1
+                if (local8 == 0 == 0) {
+                }
+            }
+            if (address(address(this)).code.length == 0 == 0) {
+            }
+            var_3 = 0x1 | ~0xff & var_3;
+            if (local5 == 0 == 0) {
+                var_3 = 0x100 | ~0xff00 & var_3;
+                undefined local9 = (0xff & var_3 / 0x100) == 0; // #refs 1
+                if (local9 == 0 == 0) {
+                }
+            }
+            undefined local8 = (0xff & var_3 / 0x100) == 0; // #refs 1
+            if (local8 == 0 == 0) {
+            }
+        }
+        if (local5 == 0) {
+        }
+        var_3 = 0x1 | ~0xff & var_3;
+        if (local5 == 0 == 0) {
+            var_3 = 0x100 | ~0xff00 & var_3;
+            undefined local8 = (0xff & var_3 / 0x100) == 0; // #refs 1
+            if (local8 == 0 == 0) {
+            }
+        }
+    }
+
+    function f77c4791(/*no signature*/) public returns (unknown) {
+        require(msg.value == 0);
+        return var_4;
+    }
+
+    function 5356c667(/*no signature*/) public payable returns (uint256) {
+        undefined local3 = 0x4; // #refs 4
+        require((msg.data.length - local3 < 0x80) == 0);
+        undefined local5 = msg.data[local3 + 0x40]; // #refs 2
+        require(local5 == (local5 & (0x1 << 0xa0) - 0x1));
+        undefined local6 = msg.data[local3 + 0x60]; // #refs 2
+        require(local6 == (local6 & (0x1 << 0xa0) - 0x1));
+        return 0x0;
+    }
+
+    function 61654bda(/*no signature*/) public returns (unknown) {
+        require(msg.value == 0);
+        return var_5;
+    }
+
+    function 92eefe9b(/*no signature*/) public {
+        require(msg.value == 0);
+        undefined local2 = 0x4; // #refs 1
+        require((msg.data.length - local2 < 0x20) == 0);
+        undefined local4 = msg.data[local2]; // #refs 2
+        require(local4 == (local4 & (0x1 << 0xa0) - 0x1));
+    }
+
+    function 490c6ca2(/*no signature*/) public returns (unknown) {
+        require(msg.value == 0);
+        return var_7;
+    }
+
+    function 4aa3aaf5(/*no signature*/) public payable {
+    }
+
+    function 4f1ef286(/*no signature*/) public payable {
+        undefined local2 = 0x4; // #refs 3
+        uint local3 = msg.data.length; // #refs 2
+        require((local3 - local2 < 0x40) == 0);
+        undefined local4 = msg.data[local2]; // #refs 3
+        require(local4 == (local4 & (0x1 << 0xa0) - 0x1));
+        require((msg.data[local2 + 0x20] > 0xffffffffffffffff) == 0);
+        undefined local6 = local2 + msg.data[local2 + 0x20]; // #refs 3
+        require(local3 > local6 + 0x1f);
+        undefined local7 = msg.data[local6]; // #refs 4
+        assert((local7 > 0xffffffffffffffff) == 0, 0x41);
+        undefined local9 = memory[0x40]; // #refs 4
+        assert((local9 + (~0x1f & 0x20 + (~0x1f & 0x1f + local7) + 0x1f) < local9 | local9 + (~0x1f & 0x20 + (~0x1f & 0x1f + local7) + 0x1f) > 0xffffffffffffffff) == 0, 0x41);
+        require((local6 + local7 + 0x20 > local3) == 0);
+        if ((address(this) - (0x3195f1b7f41a0ac67592e7639c164babe138e2c2 & (0x1 << 0xa0) - 0x1)) == 0) {
+            undefined local13 = 0x4 + memory[0x40]; // #refs 2
+        }
+        undefined local11 = 0x0; // #refs 1
+        if (((0x1 << 0xa0) - 0x1 & (0x1 << 0xa0) - 0x1 & storage[memory[local11]]) != ((0x1 << 0xa0) - 0x1 & 0x3195f1b7f41a0ac67592e7639c164babe138e2c2)) {
+            undefined local14 = 0x4 + memory[0x40]; // #refs 2
+        }
+        undefined local14 = var_4 & (0x1 << 0xa0) - 0x1; // #refs 2
+        undefined local16 = memory[0x40]; // #refs 1
+        require(staticcall(gasleft(),local14,local16,memory[0x40] - local16 + 0x4,local16,0x20) == 0 == 0);
+        undefined local19 = memory[0x40]; // #refs 2
+        require((local19 + returndatasize() - local19 < 0x20) == 0);
+        undefined local23 = memory[0x40]; // #refs 1
+        undefined local24 = memory[0x40]; // #refs 1
+        require(staticcall(gasleft(),local14,local24,0x44 + local23 - local24,local24,0x20) == 0 == 0);
+        undefined local28 = memory[0x40]; // #refs 3
+        require((local28 + returndatasize() - local28 < 0x20) == 0);
+        undefined local31 = memory[local28]; // #refs 2
+        require(local31 == local31 == 0 == 0);
+    }
+
+    function 52d1902d(/*no signature*/) public {
+        require(msg.value == 0);
+        if ((0x3195f1b7f41a0ac67592e7639c164babe138e2c2 & (0x1 << 0xa0) - 0x1) != address(this)) {
+            undefined local2 = memory[0x40]; // #refs 3
+        }
+        undefined local2 = 0x0; // #refs 1
+    }
+
+    function 0eb43f8d(/*no signature*/) public {
+        require(msg.value == 0);
+        undefined local2 = 0x4; // #refs 4
+        require((msg.data.length - local2 < 0x200) == 0);
+        undefined local5 = msg.data[local2]; // #refs 2
+        require(local5 == local5 == 0 == 0);
+    }
+
+    function 16f0115b(/*no signature*/) public {
+        require(msg.value == 0);
+    }
+
+    function 170fbe98(/*no signature*/) public payable {
+        undefined local2 = 0x4; // #refs 1
+        require((msg.data.length - local2 < 0x40) == 0);
+        undefined local4 = var_2; // #refs 1
+        if ((0x378 - local4) == 0) {
+            if ((0x8888888888c8b49200a0cbb054e5c4e2dd8b4140.balance < 0x2c68af0bb140000) == 0 == 0) {
+                undefined local7 = (0x1 << 0xa0) - 0x1 & var_8; // #refs 1
+                undefined local10 = memory[0x40]; // #refs 1
+                require(staticcall(gasleft(),(0x1 << 0xa0) - 0x1 & local7,local10,0x4 + memory[0x40] - local10,local10,0x20) == 0 == 0);
+                undefined local15 = memory[0x40]; // #refs 3
+                require((local15 + returndatasize() - local15 < 0x20) == 0);
+                undefined local18 = memory[local15]; // #refs 2
+                require(local18 == (local18 & (0x1 << 0xa0) - 0x1));
+            }
+        }
+        if (local4 == 0 == 0) {
+            undefined local6 = memory[0x40]; // #refs 1
+            require(staticcall(gasleft(),0x2777053d6764996e594c3e88af1d58d5363a2e6,local6,0x24 + memory[0x40] - local6,local6,0x0) == 0 == 0);
+            undefined local10 = memory[0x40]; // #refs 4
+            require((local10 + returndatasize() - local10 < 0x120) == 0);
+        }
+    }
+
+    function 3659cfe6(/*no signature*/) public {
+        require(msg.value == 0);
+        undefined local2 = 0x4; // #refs 1
+        require((msg.data.length - local2 < 0x20) == 0);
+    }
+
+}

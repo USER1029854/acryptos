@@ -1,0 +1,73 @@
+{
+  "0eb43f8d": [],
+  "13852f3c": [
+    "setHarvesterReward(uint256)"
+  ],
+  "13c6a9db": [],
+  "2707849d": [
+    "getAdvancedUniv3Info()"
+  ],
+  "37a66d85": [
+    "setPaused()"
+  ],
+  "45617332": [],
+  "482fe024": [
+    "withdrawAllNative()"
+  ],
+  "490c6ca2": [],
+  "4f64b2be": [
+    "tokens(uint256)"
+  ],
+  "5e4f6cab": [
+    "tokenBalances(uint256)"
+  ],
+  "61654bda": [],
+  "642a3a27": [
+    "getFactoryDeployData()"
+  ],
+  "6ce97e78": [
+    "setTickRange(int24)"
+  ],
+  "6ff97f1d": [
+    "allTokens()"
+  ],
+  "71ee95c0": [
+    "claim(address[],address[],uint256[],bytes32[][])"
+  ],
+  "76a813ae": [
+    "getPriceUsd()"
+  ],
+  "95308287": [
+    "tickRange()"
+  ],
+  "9da4b7f9": [],
+  "a524c7ea": [
+    "getPriceHistoryLength()"
+  ],
+  "ae0a4eb8": [],
+  "b1cb4914": [],
+  "b27a0484": [
+    "priceHistory(uint256)"
+  ],
+  "bd85339e": [
+    "getPriceUsdUnderlying()"
+  ],
+  "cccd8960": [
+    "harvesterReward()"
+  ],
+  "cfb53522": [],
+  "d92fc67b": [
+    "tokensLength()"
+  ],
+  "ecb9da77": [
+    "lastHarvestedAt()"
+  ],
+  "f46636e0": [
+    "balanceStaked()"
+  ],
+  "f58514a5": [],
+  "fa80327e": [],
+  "fd1a98a5": [
+    "getPriceHistory(uint256)"
+  ]
+}

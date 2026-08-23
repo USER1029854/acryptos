@@ -1,0 +1,92 @@
+{
+  "id": "208",
+  "name": "ACryptoS",
+  "address": "bsc:0x8888888888f004100C0353d657BE6300587A6CcD",
+  "symbol": "ACS",
+  "url": "https://www.acryptos.com/",
+  "description": "Advanced, Customized Strategies - ACryptoS's Automated Conc. Liquidity Manager (ACLM) for V3 DEXs consistently delivers strong yet sustainable yields, while Single-Token vaults automate leveraging for lending protocol users, growing more tokens with no IL risks.",
+  "chain": "Binance",
+  "logo": "https://icons.llamao.fi/icons/protocols/acryptos",
+  "audits": "2",
+  "gecko_id": "acryptos",
+  "cmcId": "7844",
+  "category": "Liquidity Manager",
+  "chains": [
+    "Moonbeam",
+    "Moonriver",
+    "Ethereum",
+    "Optimism",
+    "Cronos",
+    "xDai",
+    "Polygon",
+    "Fantom",
+    "Kava",
+    "Canto",
+    "Harmony",
+    "Binance",
+    "Astar",
+    "Arbitrum",
+    "Avalanche",
+    "Base",
+    "Linea"
+  ],
+  "oraclesBreakdown": [
+    {
+      "name": "Chainlink",
+      "type": "Primary",
+      "proof": [
+        "https://docs.acryptos.com/tutorials-guides/resources/oracles"
+      ],
+      "chains": [
+        {
+          "chain": "Binance"
+        },
+        {
+          "chain": "Arbitrum"
+        },
+        {
+          "chain": "Optimism"
+        },
+        {
+          "chain": "Base"
+        },
+        {
+          "chain": "Polygon"
+        }
+      ]
+    }
+  ],
+  "module": "acryptos/index.js",
+  "twitter": "acryptosdao",
+  "audit_links": [
+    "https://docs.acryptos.com/security-and-risks#audits"
+  ],
+  "governanceID": [
+    "snapshot:acryptos"
+  ],
+  "methodology": "Acryptos TVL is the USD value of token within the vault and farm contracts",
+  "tvlCodePath": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/acryptos/index.js",
+  "currentChainTvls": {
+    "Moonbeam": 0,
+    "Moonriver": 0,
+    "Ethereum": 0,
+    "Optimism": 0,
+    "Cronos": 0,
+    "xDai": 0,
+    "Polygon": 0,
+    "Fantom": 0,
+    "Kava": 0,
+    "Canto": 0,
+    "Harmony": 0,
+    "Binance": 9427852.6821,
+    "Astar": 3976.53361,
+    "Arbitrum": 873982.79205,
+    "Avalanche": 116193.65354,
+    "Base": 113809.67108,
+    "Linea": 2745.00831
+  },
+  "raises": [],
+  "hacks": [],
+  "mcap": 243003.10340974087,
+  "misrepresentedTokens": true
+}

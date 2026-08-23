@@ -1,0 +1,12 @@
+{
+  "vault": "0x35cadd2daa782556b7fd90a98663bacdb78d863e",
+  "token": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+  "controller": "0xd95b9c08285045393862607d6e5fc2d95b9ce129",
+  "strategy": "0x97add6f966e74776de2a1eb1ddae175d88448d77",
+  "totalSupply": 1962033163432077278687,
+  "balance": 2198948140488498128212,
+  "pps": 1120749731182931913,
+  "ctrl_bal": 2198948140488498128212,
+  "vault_tokbal": 0,
+  "decimals": 18
+}

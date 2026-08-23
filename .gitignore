@@ -1,0 +1,8 @@
+audit/scripts/config.sh
+audit/scripts/__pycache__/
+audit/tools/node_modules/
+audit/tools/package-lock.json
+audit/sources/56_*.json
+audit/sources/*_jsdelivr.js
+*.pyc
+audit/evidence/defillama_acryptos.json
